@@ -1,4 +1,21 @@
+import { useState, useEffect } from 'react'
+
 function App() {
+  const [version, setVersion] = useState<string>('...')
+  const [revision, setRevision] = useState<string>('')
+
+  useEffect(() => {
+    fetch('https://raw.githubusercontent.com/ssjshields/archetype/112225-beta/info.xml')
+      .then(res => res.text())
+      .then(xml => {
+        const versionMatch = xml.match(/<resource[^>]*version="([^"]+)"/)
+        const revisionMatch = xml.match(/theme_revision="([^"]+)"/)
+        if (versionMatch) setVersion(versionMatch[1])
+        if (revisionMatch) setRevision(revisionMatch[1])
+      })
+      .catch(() => setVersion('unknown'))
+  }, [])
+
   return (
     <div className="bg-background-light dark:bg-background-dark text-slate-900 dark:text-text-light min-h-screen flex flex-col overflow-x-hidden selection:bg-primary selection:text-slate-900 font-display">
       <div className="layout-container flex h-full grow flex-col">
@@ -6,7 +23,8 @@ function App() {
         <nav className="flex items-center gap-6">
           <a className="text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary transition-colors text-sm font-medium" href="#installation">Installation</a>
           <a className="text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary transition-colors text-sm font-medium" href="#features">Features</a>
-          <a className="text-sm font-bold text-primary hover:text-primary/80 transition-colors" href="https://discord.gg/your-invite">Discord</a>
+          <a className="text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary transition-colors text-sm font-medium" href="https://github.com/ssjshields/archetype">GitHub</a>
+          <a className="text-sm font-bold text-primary hover:text-primary/80 transition-colors" href="https://discord.gg/rYg7ntqQRY">Discord</a>
         </nav>
       </header>
 
@@ -29,7 +47,7 @@ function App() {
               <span>Download Theme</span>
             </a>
           </div>
-          <div className="text-xs font-mono text-slate-500 mt-2">Latest Release: v1.6</div>
+          <div className="text-xs font-mono text-slate-500 mt-2">Latest Release: v{version}{revision && ` (rev ${revision})`}</div>
         </section>
 
         <section className="w-full mb-20" id="features">
@@ -77,7 +95,7 @@ function App() {
                       1
                     </span>
                     <h4 className="flex items-center mb-2 text-lg font-semibold text-white">Download the Theme</h4>
-                    <p className="mb-4 text-base font-normal text-slate-400">Get the latest .zip file from the releases page.</p>
+                    <p className="mb-4 text-base font-normal text-slate-400">Get the latest .zip file from the github page.</p>
                   </li>
                   <li className="mb-10 ml-6">
                     <span className="absolute flex items-center justify-center w-8 h-8 rounded-full -left-4 ring-4 ring-card-dark bg-border-dark text-slate-400 font-bold text-sm">
@@ -105,7 +123,7 @@ function App() {
                   <p className="text-slate-400 text-sm mb-6">
                     Want to customize your theme? Use our web customizer to choose your own colors and configurations
                   </p>
-                  <a className="block w-full text-center py-3 px-4 rounded bg-transparent border border-primary text-primary hover:bg-primary hover:text-background-dark transition-all font-semibold text-sm" href="#">
+                  <a className="block w-full text-center py-3 px-4 rounded bg-transparent border border-primary text-primary hover:bg-primary hover:text-background-dark transition-all font-semibold text-sm" href="https://archetype-installer.vercel.app/">
                     Launch Studio
                   </a>
                 </div>
@@ -116,7 +134,7 @@ function App() {
 
         <section className="w-full flex flex-col items-center pt-8 border-t border-border-dark">
           <h3 className="text-lg font-semibold text-white mb-4">Need Help?</h3>
-          <a className="group flex items-center gap-3 bg-[#5865F2] hover:bg-[#4752C4] text-white px-6 py-3 rounded-lg transition-all shadow-subtle hover:shadow-lg hover:-translate-y-0.5" href="#">
+          <a className="group flex items-center gap-3 bg-[#5865F2] hover:bg-[#4752C4] text-white px-6 py-3 rounded-lg transition-all shadow-subtle hover:shadow-lg hover:-translate-y-0.5" href="https://discord.gg/rYg7ntqQRY">
             <span className="material-symbols-outlined text-[24px]">forum</span>
             <span className="font-bold">Join Discord Support</span>
           </a>
