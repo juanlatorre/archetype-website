@@ -103,7 +103,7 @@ function App() {
                     </span>
                     <h4 className="mb-2 text-lg font-semibold text-white">Locate Game Folder</h4>
                     <p className="text-base font-normal text-slate-400">Navigate to your PokeMMO installation directory.</p>
-                    <code className="mt-2 block p-2 bg-background-dark rounded text-xs text-primary font-mono">/data/themes/</code>
+                    <code className="mt-2 block p-2 bg-background-dark rounded text-xs text-primary font-mono">/data/mods/</code>
                   </li>
                   <li className="ml-6">
                     <span className="absolute flex items-center justify-center w-8 h-8 rounded-full -left-4 ring-4 ring-card-dark bg-border-dark text-slate-400 font-bold text-sm">
