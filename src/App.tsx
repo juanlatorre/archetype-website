@@ -31,8 +31,8 @@ function App() {
       <main className="flex-1 flex flex-col items-center w-full max-w-[1000px] mx-auto px-6 py-10 lg:py-16">
         <section className="w-full flex flex-col items-center text-center gap-6 mb-16">
           <div className="mb-4">
-            <div className="size-24 rounded-2xl bg-gradient-to-br from-card-dark to-background-dark border border-border-dark flex items-center justify-center mx-auto shadow-sm">
-              <span className="material-symbols-outlined text-primary !text-6xl">token</span>
+            <div className="size-24 rounded-2xl bg-gradient-to-br from-card-dark to-background-dark border border-border-dark flex items-center justify-center mx-auto shadow-sm overflow-hidden">
+              <img src="/icon-192.png" alt="Archetype Logo" className="w-20 h-20 object-contain" />
             </div>
           </div>
           <h1 className="text-slate-900 dark:text-white text-4xl md:text-5xl font-black tracking-tight">
