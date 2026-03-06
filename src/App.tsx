@@ -39,7 +39,7 @@ function App() {
             Archetype
           </h1>
           <p className="text-slate-600 dark:text-slate-400 text-lg md:text-xl font-normal leading-relaxed max-w-[600px]">
-            Archetype is a custom user interface for the online video game PokeMMO.
+            A custom user interface for the online video game PokeMMO.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 mt-4 w-full justify-center">
             <a className="flex items-center justify-center rounded-lg h-12 px-8 bg-primary hover:bg-primary/90 text-background-dark text-base font-bold transition-colors w-full sm:w-auto" href="#installation">
