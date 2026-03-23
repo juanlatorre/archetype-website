@@ -135,7 +135,7 @@ function App() {
                     <span className="absolute flex items-center justify-center w-8 h-8 rounded-full -left-4 ring-4 ring-card-dark bg-border-dark text-slate-400 font-bold text-sm">
                       2
                     </span>
-                    <p className="text-base font-normal text-slate-400">Open the ZIP, open the 31226-beta folder, drag the archetype-* folders as desried into data\mods</p>
+                    <p className="text-base font-normal text-slate-400">Open the ZIP, open the 31226-beta folder, drag the archetype-* folders as desired into data\mods</p>
                   </li>
                   <li className="mb-10 ml-6">
                     <span className="absolute flex items-center justify-center w-8 h-8 rounded-full -left-4 ring-4 ring-card-dark bg-border-dark text-slate-400 font-bold text-sm">
@@ -153,7 +153,7 @@ function App() {
                     <span className="absolute flex items-center justify-center w-8 h-8 rounded-full -left-4 ring-4 ring-card-dark bg-border-dark text-slate-400 font-bold text-sm">
                       5
                     </span>
-                    <p className="text-base font-normal text-slate-400">Select ONE of the FOUR available icon mods, if desried</p>
+                    <p className="text-base font-normal text-slate-400">Select ONE of the FOUR available icon mods, if desired</p>
                   </li>
                   <li className="mb-10 ml-6">
                     <span className="absolute flex items-center justify-center w-8 h-8 rounded-full -left-4 ring-4 ring-card-dark bg-border-dark text-slate-400 font-bold text-sm">
