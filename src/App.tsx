@@ -5,15 +5,50 @@ function App() {
   const [revision, setRevision] = useState<string>('')
 
   useEffect(() => {
-    fetch('https://raw.githubusercontent.com/ssjshields/archetype/112225-beta/info.xml')
-      .then(res => res.text())
-      .then(xml => {
+    let cancelled = false
+
+    const loadReleaseInfo = async () => {
+      try {
+        const repoResponse = await fetch('https://api.github.com/repos/ssjshields/archetype')
+        if (!repoResponse.ok) throw new Error('Failed to load repository metadata')
+
+        const repoData = await repoResponse.json() as { default_branch?: string }
+        const defaultBranch = repoData.default_branch
+        if (!defaultBranch) throw new Error('Default branch not found')
+
+        const candidateUrls = [
+          `https://raw.githubusercontent.com/ssjshields/archetype/${defaultBranch}/archetype-theme/info.xml`,
+          `https://raw.githubusercontent.com/ssjshields/archetype/${defaultBranch}/info.xml`,
+        ]
+
+        let xml: string | null = null
+        for (const url of candidateUrls) {
+          const response = await fetch(url)
+          if (response.ok) {
+            xml = await response.text()
+            break
+          }
+        }
+
+        if (!xml) throw new Error('Could not locate info.xml')
+
         const versionMatch = xml.match(/<resource[^>]*version="([^"]+)"/)
         const revisionMatch = xml.match(/theme_revision="([^"]+)"/)
-        if (versionMatch) setVersion(versionMatch[1])
-        if (revisionMatch) setRevision(revisionMatch[1])
-      })
-      .catch(() => setVersion('unknown'))
+
+        if (!cancelled) {
+          if (versionMatch) setVersion(versionMatch[1])
+          if (revisionMatch) setRevision(revisionMatch[1])
+        }
+      } catch {
+        if (!cancelled) setVersion('unknown')
+      }
+    }
+
+    void loadReleaseInfo()
+
+    return () => {
+      cancelled = true
+    }
   }, [])
 
   return (
