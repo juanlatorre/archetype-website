@@ -92,28 +92,28 @@ function App() {
               <div className="text-2xl pt-1">🌱</div>
               <div>
                 <h4 className="text-white font-semibold mb-1">Lightweight</h4>
-                <p className="text-slate-400 text-sm leading-relaxed">Minimal impact on game performance with a clean codebase.</p>
+                <p className="text-slate-400 text-sm leading-relaxed">total interface overhaul; new animations and windows</p>
               </div>
             </div>
             <div className="flex gap-4 p-5 rounded-lg border border-border-dark bg-card-dark/50 hover:bg-card-dark transition-colors">
               <div className="text-2xl pt-1">✂️</div>
               <div>
                 <h4 className="text-white font-semibold mb-1">Customizable</h4>
-                <p className="text-slate-400 text-sm leading-relaxed">Easy to tweak and modify to suit your personal preferences.</p>
+                <p className="text-slate-400 text-sm leading-relaxed">new icons (moveset, types, abilities, alpha, shiny, etc.)</p>
               </div>
             </div>
             <div className="flex gap-4 p-5 rounded-lg border border-border-dark bg-card-dark/50 hover:bg-card-dark transition-colors">
               <div className="text-2xl pt-1">🛠️</div>
               <div>
                 <h4 className="text-white font-semibold mb-1">Utility Focused</h4>
-                <p className="text-slate-400 text-sm leading-relaxed">Built with competitive play and utility access in mind.</p>
+                <p className="text-slate-400 text-sm leading-relaxed">modular framework that allows control of the color palette</p>
               </div>
             </div>
             <div className="flex gap-4 p-5 rounded-lg border border-border-dark bg-card-dark/50 hover:bg-card-dark transition-colors">
               <div className="text-2xl pt-1">📚</div>
               <div>
                 <h4 className="text-white font-semibold mb-1">Well Documented</h4>
-                <p className="text-slate-400 text-sm leading-relaxed">Comprehensive guides and documentation for installation.</p>
+                <p className="text-slate-400 text-sm leading-relaxed">multi-language support (utilizes Noto Sans.)</p>
               </div>
             </div>
           </div>
@@ -129,23 +129,49 @@ function App() {
                     <span className="absolute flex items-center justify-center w-8 h-8 rounded-full -left-4 ring-4 ring-card-dark bg-primary text-background-dark font-bold text-sm">
                       1
                     </span>
-                    <h4 className="flex items-center mb-2 text-lg font-semibold text-white">Download the Theme</h4>
-                    <p className="mb-4 text-base font-normal text-slate-400">Get the latest .zip file from the github page.</p>
+                    <p className="mb-4 text-base font-normal text-slate-400">Download the mod</p>
                   </li>
                   <li className="mb-10 ml-6">
                     <span className="absolute flex items-center justify-center w-8 h-8 rounded-full -left-4 ring-4 ring-card-dark bg-border-dark text-slate-400 font-bold text-sm">
                       2
                     </span>
-                    <h4 className="mb-2 text-lg font-semibold text-white">Locate Game Folder</h4>
-                    <p className="text-base font-normal text-slate-400">Navigate to your PokeMMO installation directory.</p>
-                    <code className="mt-2 block p-2 bg-background-dark rounded text-xs text-primary font-mono">/data/mods/</code>
+                    <p className="text-base font-normal text-slate-400">Open the ZIP, open the 31226-beta folder, drag the archetype-* folders as desried into data\mods</p>
                   </li>
-                  <li className="ml-6">
+                  <li className="mb-10 ml-6">
                     <span className="absolute flex items-center justify-center w-8 h-8 rounded-full -left-4 ring-4 ring-card-dark bg-border-dark text-slate-400 font-bold text-sm">
                       3
                     </span>
-                    <h4 className="mb-2 text-lg font-semibold text-white">Extract &amp; Activate</h4>
-                    <p className="text-base font-normal text-slate-400">Extract the downloaded folder into the themes directory. Open the game, go to Settings &gt; Interface, and select "Archetype".</p>
+                    <p className="text-base font-normal text-slate-400">Navigate to PokeMMO Mod Management</p>
+                  </li>
+                  <li className="mb-10 ml-6">
+                    <span className="absolute flex items-center justify-center w-8 h-8 rounded-full -left-4 ring-4 ring-card-dark bg-border-dark text-slate-400 font-bold text-sm">
+                      4
+                    </span>
+                    <p className="text-base font-normal text-slate-400">Select the Archetype Theme Mod</p>
+                  </li>
+                  <li className="mb-10 ml-6">
+                    <span className="absolute flex items-center justify-center w-8 h-8 rounded-full -left-4 ring-4 ring-card-dark bg-border-dark text-slate-400 font-bold text-sm">
+                      5
+                    </span>
+                    <p className="text-base font-normal text-slate-400">Select ONE of the FOUR available icon mods, if desried</p>
+                  </li>
+                  <li className="mb-10 ml-6">
+                    <span className="absolute flex items-center justify-center w-8 h-8 rounded-full -left-4 ring-4 ring-card-dark bg-border-dark text-slate-400 font-bold text-sm">
+                      6
+                    </span>
+                    <p className="text-base font-normal text-slate-400">Restart your client</p>
+                  </li>
+                  <li className="mb-10 ml-6">
+                    <span className="absolute flex items-center justify-center w-8 h-8 rounded-full -left-4 ring-4 ring-card-dark bg-border-dark text-slate-400 font-bold text-sm">
+                      7
+                    </span>
+                    <p className="text-base font-normal text-slate-400">Select Archetype Theme from the Settings -&gt; Interface menu, restart your client</p>
+                  </li>
+                  <li className="ml-6">
+                    <span className="absolute flex items-center justify-center w-8 h-8 rounded-full -left-4 ring-4 ring-card-dark bg-border-dark text-slate-400 font-bold text-sm">
+                      8
+                    </span>
+                    <p className="text-base font-normal text-slate-400">Enjoy</p>
                   </li>
                 </ol>
               </div>
