@@ -52,13 +52,13 @@ function App() {
   }, [])
 
   return (
-    <div className="bg-background-light dark:bg-background-dark text-slate-900 dark:text-text-light min-h-screen flex flex-col overflow-x-hidden selection:bg-primary selection:text-slate-900 font-display">
+    <div className="bg-background-dark text-text-light min-h-screen flex flex-col overflow-x-hidden selection:bg-primary selection:text-slate-900 font-display">
       <div className="layout-container flex h-full grow flex-col">
       <header className="flex items-center justify-end whitespace-nowrap border-b border-transparent bg-transparent px-6 lg:px-10 py-6">
         <nav className="flex items-center gap-6">
-          <a className="text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary transition-colors text-sm font-medium" href="#installation">Installation</a>
-          <a className="text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary transition-colors text-sm font-medium" href="#features">Features</a>
-          <a className="text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary transition-colors text-sm font-medium" href="https://github.com/ssjshields/archetype">GitHub</a>
+          <a className="text-slate-400 hover:text-primary transition-colors text-sm font-medium" href="#installation">Installation</a>
+          <a className="text-slate-400 hover:text-primary transition-colors text-sm font-medium" href="#features">Features</a>
+          <a className="text-slate-400 hover:text-primary transition-colors text-sm font-medium" href="https://github.com/ssjshields/archetype">GitHub</a>
           <a className="text-sm font-bold text-primary hover:text-primary/80 transition-colors" href="https://discord.gg/rYg7ntqQRY">Discord</a>
         </nav>
       </header>
@@ -70,10 +70,10 @@ function App() {
               <img src="/icon-192.png" alt="Archetype Logo" className="w-20 h-20 object-contain" />
             </div>
           </div>
-          <h1 className="text-slate-900 dark:text-white text-4xl md:text-5xl font-black tracking-tight">
+          <h1 className="text-white text-4xl md:text-5xl font-black tracking-tight">
             Archetype
           </h1>
-          <p className="text-slate-600 dark:text-slate-400 text-lg md:text-xl font-normal leading-relaxed max-w-[600px]">
+          <p className="text-slate-400 text-lg md:text-xl font-normal leading-relaxed max-w-[600px]">
             A custom user interface for the online video game PokeMMO.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 mt-4 w-full justify-center">
@@ -206,8 +206,8 @@ function App() {
       </main>
 
       <footer className="border-t border-border-dark bg-background-dark py-8 px-6 text-center">
-        <p className="text-slate-600 dark:text-slate-500 text-xs font-medium mb-2">© {new Date().getFullYear()} Archetype. Not affiliated with PokeMMO.</p>
-        <div className="flex justify-center gap-4 text-xs text-slate-600 dark:text-slate-500">
+        <p className="text-slate-500 text-xs font-medium mb-2">© {new Date().getFullYear()} Archetype. Not affiliated with PokeMMO.</p>
+        <div className="flex justify-center gap-4 text-xs text-slate-500">
           <a className="hover:text-primary transition-colors" href="https://github.com/ssjshields/archetype">GitHub</a>
         </div>
       </footer>
